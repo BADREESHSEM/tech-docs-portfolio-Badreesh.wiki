@@ -30,7 +30,7 @@ To be able to search for games, you need to be logged into your Steam account.
 If the game is available in Steam, it will show up on the screen.
 # How to add games to wish list
 Adding a game to your wishlist helps you keep track of all the games that you are interested in, but not ready to buy.
-# Prerequisites
+## Prerequisites
 To add a game to your wish list, you need to be logged into your Steam account
 ## Steps
 1. Search for the game you want to add to your wish list (You can use [How to search for games?](https://github.com/MartaGyurova/tech-docu/wiki/Getting-Started-With-Steam#How-to-search-for-games) for reference)
@@ -70,7 +70,7 @@ Thanks to Steam, you can enjoy a gaming experience on all major operating system
 
 This is an infographic.
 
-## Need help with something?
+### Need help with something?
 Contact [badreeshsemwal@gmail.com](mailto::badreeshsemwal@gmail.com)
 
 
